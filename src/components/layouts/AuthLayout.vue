@@ -15,9 +15,11 @@ const password = ref('')
           <div
             class="flex h-9 w-9 items-center justify-center rounded-lg bg-primary-500 text-sm font-bold text-white"
           >
-            PV
+            FTK
           </div>
-          <span class="text-xl font-semibold text-surface-900 dark:text-white">Frontend Toolkit</span>
+          <span class="text-xl font-semibold text-surface-900 dark:text-white"
+            >Frontend Toolkit</span
+          >
         </div>
 
         <div class="mt-8">
@@ -176,7 +178,7 @@ const password = ref('')
         <div
           class="mx-auto mb-8 flex h-20 w-20 items-center justify-center rounded-2xl bg-white/10 backdrop-blur-sm"
         >
-          <div class="text-3xl font-bold text-white">PV</div>
+          <div class="text-3xl font-bold text-white">FTK</div>
         </div>
         <h2 class="text-3xl font-bold text-white">Start building today</h2>
         <p class="mt-4 text-lg text-primary-200">

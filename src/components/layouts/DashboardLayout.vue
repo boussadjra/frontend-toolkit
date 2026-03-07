@@ -39,7 +39,7 @@ const navItems: NavItem[] = [
         <div
           class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary-500 text-sm font-bold text-white"
         >
-          PV
+          FTK
         </div>
         <span
           v-if="sidebarOpen"
@@ -121,9 +121,11 @@ const navItems: NavItem[] = [
               <div
                 class="flex h-9 w-9 items-center justify-center rounded-lg bg-primary-500 text-sm font-bold text-white"
               >
-                PV
+                FTK
               </div>
-              <span class="text-lg font-semibold text-surface-900 dark:text-white">Frontend Toolkit</span>
+              <span class="text-lg font-semibold text-surface-900 dark:text-white"
+                >Frontend Toolkit</span
+              >
             </div>
             <button
               class="rounded-lg p-1.5 text-surface-500 hover:bg-surface-100 dark:hover:bg-surface-800"

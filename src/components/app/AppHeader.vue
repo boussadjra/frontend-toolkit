@@ -23,7 +23,7 @@ const navLinks = [
         <div
           class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary-500 text-sm font-bold text-white"
         >
-          PV
+          FTK
         </div>
         <span class="text-lg font-semibold tracking-tight text-surface-900 dark:text-white">
           Frontend Toolkit
