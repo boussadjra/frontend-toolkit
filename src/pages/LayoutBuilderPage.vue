@@ -350,7 +350,13 @@ const { copied, copy } = useClipboard()
 const { html: highlightedHtml, loading: hlLoading, highlight } = useHighlighter()
 const showCode = ref(false)
 
-watch(generatedCode, (code) => highlight(code), { immediate: true })
+watch(
+  [generatedCode, showCode],
+  ([code, codeVisible]) => {
+    if (codeVisible) highlight(code)
+  },
+  { immediate: true }
+)
 </script>
 
 <template>

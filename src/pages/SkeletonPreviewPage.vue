@@ -17,9 +17,9 @@ const layout = computed(() => getLayoutById(id.value))
 const activeTab = ref<'preview' | 'code'>('preview')
 
 watch(
-  () => layout.value?.code,
-  (code) => {
-    if (code) highlight(code)
+  [() => layout.value?.code, activeTab],
+  ([code, tab]) => {
+    if (tab === 'code' && code) highlight(code)
   },
   { immediate: true }
 )

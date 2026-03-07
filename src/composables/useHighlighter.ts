@@ -1,15 +1,37 @@
-import { ref, onMounted } from 'vue'
-import { createHighlighter, type Highlighter } from 'shiki'
+import { ref } from 'vue'
 
-let highlighterPromise: Promise<Highlighter> | null = null
+type MinimalHighlighter = {
+  codeToHtml: (
+    code: string,
+    options: {
+      lang: string
+      themes: {
+        light: string
+        dark: string
+      }
+    }
+  ) => string
+}
+
+let highlighterPromise: Promise<MinimalHighlighter> | null = null
 
 function getHighlighter() {
   if (!highlighterPromise) {
-    highlighterPromise = createHighlighter({
-      themes: ['github-dark', 'github-light'],
-      langs: ['html']
-    })
+    highlighterPromise = Promise.all([
+      import('shiki/core'),
+      import('shiki/engine/javascript'),
+      import('shiki/langs/html.mjs'),
+      import('shiki/themes/github-dark.mjs'),
+      import('shiki/themes/github-light.mjs')
+    ]).then(([core, engine, html, githubDark, githubLight]) =>
+      core.createHighlighterCore({
+        engine: engine.createJavaScriptRegexEngine(),
+        langs: [html.default],
+        themes: [githubDark.default, githubLight.default]
+      })
+    )
   }
+
   return highlighterPromise
 }
 

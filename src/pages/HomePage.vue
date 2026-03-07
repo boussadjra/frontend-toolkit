@@ -157,6 +157,12 @@ const stats = [
                 Skeleton Layouts
               </button>
             </div>
+            <div
+              class="mt-5 inline-flex flex-wrap items-center gap-2 rounded-2xl border border-emerald-200 bg-emerald-50/80 px-4 py-2 text-sm text-emerald-800 backdrop-blur dark:border-emerald-900/80 dark:bg-emerald-950/40 dark:text-emerald-300"
+            >
+              <span class="i-lucide-cloud-upload size-4" />
+              Netlify-ready static deployment with SPA routing configured.
+            </div>
           </div>
           <!-- Right: bento mini-preview -->
           <div class="relative hidden lg:block">
@@ -429,11 +435,14 @@ const stats = [
               <span class="i-lucide-wand-sparkles size-3" />
               Design Tools
             </div>
-            <h2 class="text-3xl font-bold tracking-tight text-surface-900 sm:text-4xl dark:text-white">
+            <h2
+              class="text-3xl font-bold tracking-tight text-surface-900 sm:text-4xl dark:text-white"
+            >
               Build assets, not just pages
             </h2>
             <p class="mt-4 max-w-2xl text-lg text-surface-600 dark:text-surface-400">
-              Use interactive helpers for clip paths and SVG markup when you need custom visuals to match your layouts.
+              Use interactive helpers for clip paths and SVG markup when you need custom visuals to
+              match your layouts.
             </p>
           </div>
           <RouterLink
@@ -452,16 +461,23 @@ const stats = [
           >
             <div class="flex items-start justify-between gap-4">
               <div>
-                <p class="text-sm font-semibold text-surface-900 dark:text-white">Clip Path Builder</p>
+                <p class="text-sm font-semibold text-surface-900 dark:text-white">
+                  Clip Path Builder
+                </p>
                 <p class="mt-2 text-sm leading-relaxed text-surface-500 dark:text-surface-400">
-                  Generate `polygon()`, `inset()`, and `circle()` shapes with live CSS output and quick presets.
+                  Generate `polygon()`, `inset()`, and `circle()` shapes with live CSS output and
+                  quick presets.
                 </p>
               </div>
               <span class="i-lucide-spline-pointer size-5 text-primary-500 dark:text-primary-400" />
             </div>
-            <div class="mt-6 rounded-2xl border border-surface-200 bg-white p-4 dark:border-surface-700 dark:bg-surface-900">
+            <div
+              class="mt-6 rounded-2xl border border-surface-200 bg-white p-4 dark:border-surface-700 dark:bg-surface-900"
+            >
               <div class="flex gap-3">
-                <div class="h-24 w-24 rounded-2xl bg-linear-to-br from-primary-500 to-emerald-400 [clip-path:polygon(16%_0%,100%_0%,84%_100%,0%_100%)]" />
+                <div
+                  class="h-24 w-24 rounded-2xl bg-linear-to-br from-primary-500 to-emerald-400 [clip-path:polygon(16%_0%,100%_0%,84%_100%,0%_100%)]"
+                />
                 <div class="flex-1 space-y-2">
                   <div class="h-3 w-1/3 rounded skeleton-pattern-subtle" />
                   <div class="h-9 rounded skeleton-pattern" />
@@ -483,16 +499,23 @@ const stats = [
               <div>
                 <p class="text-sm font-semibold text-surface-900 dark:text-white">SVG Editor</p>
                 <p class="mt-2 text-sm leading-relaxed text-surface-500 dark:text-surface-400">
-                  Edit raw SVG, load starter presets, validate markup, and preview the result against light or dark canvases.
+                  Edit raw SVG, load starter presets, validate markup, and preview the result
+                  against light or dark canvases.
                 </p>
               </div>
               <span class="i-lucide-file-image size-5 text-primary-500 dark:text-primary-400" />
             </div>
-            <div class="mt-6 rounded-2xl border border-surface-200 bg-white p-4 dark:border-surface-700 dark:bg-surface-900">
+            <div
+              class="mt-6 rounded-2xl border border-surface-200 bg-white p-4 dark:border-surface-700 dark:bg-surface-900"
+            >
               <div class="grid grid-cols-[120px,1fr] gap-4">
                 <div class="rounded-2xl bg-surface-100 p-3 dark:bg-surface-800">
-                  <div class="flex h-full items-center justify-center rounded-xl border border-dashed border-primary-300 bg-white dark:border-primary-700 dark:bg-surface-900">
-                    <div class="h-12 w-12 rounded-full bg-linear-to-br from-primary-500 to-emerald-400" />
+                  <div
+                    class="flex h-full items-center justify-center rounded-xl border border-dashed border-primary-300 bg-white dark:border-primary-700 dark:bg-surface-900"
+                  >
+                    <div
+                      class="h-12 w-12 rounded-full bg-linear-to-br from-primary-500 to-emerald-400"
+                    />
                   </div>
                 </div>
                 <div class="space-y-2 rounded-2xl bg-surface-950 p-3 dark:bg-black">

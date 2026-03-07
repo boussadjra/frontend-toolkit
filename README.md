@@ -1,5 +1,7 @@
 # Frontend Toolkit Blocks
 
+![Netlify-ready](https://img.shields.io/badge/Netlify-ready-00C7B7?logo=netlify&logoColor=white)
+
 A curated collection of **responsive Vue 3 component layouts, page blocks, and premium UI assets** — ready to copy, paste, and ship.
 
 Built with **Vue 3**, **TypeScript**, **Tailwind CSS v4**, and **Vite**.
@@ -46,6 +48,28 @@ pnpm build
 
 # Run tests
 pnpm test:unit
+```
+
+## Deploy To Netlify
+
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/boussadjra/frontend-toolkit)
+
+The project is configured for Netlify with:
+
+- `netlify.toml` for the build command and publish directory
+- `public/_redirects` for Vue Router history-mode fallback
+
+Netlify settings:
+
+- Build command: `pnpm build`
+- Publish directory: `dist`
+- Node version: `22`
+
+If you prefer the CLI after logging in:
+
+```bash
+pnpm --package=netlify-cli dlx netlify login
+pnpm --package=netlify-cli dlx netlify init
 ```
 
 ## Project Structure
